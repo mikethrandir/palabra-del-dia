@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Palabra del día</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="contenedor">
+    <header>
+      <p class="etiqueta">Palabra del día</p>
+      <p id="fecha" class="fecha"></p>
+    </header>
+
+    <p id="estado" class="estado" role="status"></p>
+
+    <article class="tarjeta" aria-live="polite">
+      <h1 id="palabra"></h1>
+      <p id="categoria" class="categoria"></p>
+      <p id="definicion" class="definicion"></p>
+      <h2>Ejemplos</h2>
+      <ul id="ejemplos"></ul>
+    </article>
+  </main>
+</body>
+</html>

@@ -1,0 +1,272 @@
+[
+  {
+    "palabra": "aurora",
+    "definicion": "Luz que aparece en el cielo antes de salir el sol.",
+    "ejemplos": [
+      "La aurora tiñó el horizonte de rosa.",
+      "Salimos a ver la aurora antes de desayunar."
+    ],
+    "categoria": "naturaleza"
+  },
+  {
+    "palabra": "efímero",
+    "definicion": "Que dura muy poco tiempo.",
+    "ejemplos": [
+      "La belleza del instante es efímera.",
+      "Guardó aquel recuerdo efímero en una foto."
+    ],
+    "categoria": "tiempo"
+  },
+  {
+    "palabra": "sosiego",
+    "definicion": "Tranquilidad y calma.",
+    "ejemplos": [
+      "Después de la tormenta llegó el sosiego.",
+      "Hablaba con un sosiego que tranquilizaba."
+    ],
+    "categoria": "sentimientos"
+  },
+  {
+    "palabra": "brisa",
+    "definicion": "Viento suave y agradable.",
+    "ejemplos": [
+      "Una brisa fresca entró por la ventana.",
+      "La brisa movía las hojas de los árboles."
+    ],
+    "categoria": "naturaleza"
+  },
+  {
+    "palabra": "destello",
+    "definicion": "Luz breve e intensa.",
+    "ejemplos": [
+      "Un destello delató su presencia.",
+      "Hubo un destello en la pantalla y se apagó."
+    ],
+    "categoria": "luz"
+  },
+  {
+    "palabra": "añoranza",
+    "definicion": "Sentimiento de nostalgia por algo ausente.",
+    "ejemplos": [
+      "Sentía añoranza de su pueblo.",
+      "La canción le despertó una dulce añoranza."
+    ],
+    "categoria": "sentimientos"
+  },
+  {
+    "palabra": "susurro",
+    "definicion": "Sonido suave, como el de una voz baja.",
+    "ejemplos": [
+      "Se oyó un susurro entre las hojas.",
+      "Me lo dijo en un susurro."
+    ],
+    "categoria": "sonido"
+  },
+  {
+    "palabra": "horizonte",
+    "definicion": "Línea donde parece unirse el cielo y la tierra.",
+    "ejemplos": [
+      "El sol se escondía en el horizonte.",
+      "Miró el horizonte con calma."
+    ],
+    "categoria": "naturaleza"
+  },
+  {
+    "palabra": "lucidez",
+    "definicion": "Claridad para entender o razonar.",
+    "ejemplos": [
+      "Recuperó la lucidez después de la siesta.",
+      "Explicó el problema con lucidez."
+    ],
+    "categoria": "mente"
+  },
+  {
+    "palabra": "chispa",
+    "definicion": "Partícula encendida que salta de un fuego; también, idea breve.",
+    "ejemplos": [
+      "Una chispa saltó de la hoguera.",
+      "La charla encendió una chispa de creatividad."
+    ],
+    "categoria": "fuego"
+  },
+  {
+    "palabra": "serenidad",
+    "definicion": "Estado de calma y paz interior.",
+    "ejemplos": [
+      "Afrontó la espera con serenidad.",
+      "La serenidad del lago invitaba a quedarse."
+    ],
+    "categoria": "sentimientos"
+  },
+  {
+    "palabra": "eco",
+    "definicion": "Sonido que se repite al reflejarse en una superficie.",
+    "ejemplos": [
+      "Su voz tuvo eco en el valle.",
+      "Las risas volvieron como un eco."
+    ],
+    "categoria": "sonido"
+  },
+  {
+    "palabra": "fulgor",
+    "definicion": "Brillo intenso.",
+    "ejemplos": [
+      "El fulgor de la luna guiaba el camino.",
+      "Se apagó el fulgor de la hoguera."
+    ],
+    "categoria": "luz"
+  },
+  {
+    "palabra": "vaivén",
+    "definicion": "Movimiento alternativo de un lado a otro.",
+    "ejemplos": [
+      "El vaivén del barco mareaba a los niños.",
+      "Vivía en un constante vaivén entre dos ciudades."
+    ],
+    "categoria": "movimiento"
+  },
+  {
+    "palabra": "quimera",
+    "definicion": "Ilusión o proyecto irrealizable.",
+    "ejemplos": [
+      "Perseguir esa quimera le quitó el sueño.",
+      "Para él, viajar sin mapa era una quimera."
+    ],
+    "categoria": "imaginación"
+  },
+  {
+    "palabra": "umbral",
+    "definicion": "Parte inferior de una puerta; también, inicio de algo.",
+    "ejemplos": [
+      "Se detuvo en el umbral de la casa.",
+      "Ese verano fue el umbral de una etapa nueva."
+    ],
+    "categoria": "espacio"
+  },
+  {
+    "palabra": "arrullo",
+    "definicion": "Sonido suave con que se calma a un niño.",
+    "ejemplos": [
+      "El arrullo de su voz durmió al bebé.",
+      "El mar hacía un arrullo constante."
+    ],
+    "categoria": "sonido"
+  },
+  {
+    "palabra": "centella",
+    "definicion": "Chispa o destello breve de fuego.",
+    "ejemplos": [
+      "Una centella iluminó la noche.",
+      "Saltó una centella de la chimenea."
+    ],
+    "categoria": "fuego"
+  },
+  {
+    "palabra": "entusiasmo",
+    "definicion": "Alegría intensa por algo que se desea o admira.",
+    "ejemplos": [
+      "Hablaba del viaje con entusiasmo.",
+      "El equipo recibió la noticia con entusiasmo."
+    ],
+    "categoria": "sentimientos"
+  },
+  {
+    "palabra": "marea",
+    "definicion": "Movimiento periódico de subida y bajada del mar.",
+    "ejemplos": [
+      "La marea cubrió la playa.",
+      "Esperamos a que bajara la marea."
+    ],
+    "categoria": "naturaleza"
+  },
+  {
+    "palabra": "sendero",
+    "definicion": "Camino estrecho, especialmente en el campo.",
+    "ejemplos": [
+      "El sendero subía entre pinos.",
+      "Perdimos el sendero al anochecer."
+    ],
+    "categoria": "naturaleza"
+  },
+  {
+    "palabra": "asombro",
+    "definicion": "Admiración o sorpresa grande.",
+    "ejemplos": [
+      "Miró el cielo con asombro.",
+      "La noticia causó asombro en la sala."
+    ],
+    "categoria": "sentimientos"
+  },
+  {
+    "palabra": "ternura",
+    "definicion": "Cariño suave y delicado.",
+    "ejemplos": [
+      "Le habló con ternura.",
+      "La ternura de aquel gesto me emocionó."
+    ],
+    "categoria": "sentimientos"
+  },
+  {
+    "palabra": "vínculo",
+    "definicion": "Unión o relación entre personas o cosas.",
+    "ejemplos": [
+      "La amistad creó un vínculo fuerte.",
+      "Existía un vínculo entre aquellos documentos."
+    ],
+    "categoria": "relaciones"
+  },
+  {
+    "palabra": "raíz",
+    "definicion": "Parte de la planta que crece bajo tierra; también, origen.",
+    "ejemplos": [
+      "Las raíces del árbol eran profundas.",
+      "Ese barrio es la raíz de su familia."
+    ],
+    "categoria": "naturaleza"
+  },
+  {
+    "palabra": "vuelo",
+    "definicion": "Acción de volar; también, trayectoria de un ave o avión.",
+    "ejemplos": [
+      "El vuelo duró dos horas.",
+      "Un pájaro cruzó con un vuelo bajo."
+    ],
+    "categoria": "movimiento"
+  },
+  {
+    "palabra": "silencio",
+    "definicion": "Falta de ruido o de palabras.",
+    "ejemplos": [
+      "Guardó unos segundos de silencio.",
+      "El silencio de la biblioteca era absoluto."
+    ],
+    "categoria": "sonido"
+  },
+  {
+    "palabra": "promesa",
+    "definicion": "Palabra u oferta de hacer algo.",
+    "ejemplos": [
+      "Me hizo una promesa y la cumplió.",
+      "Aquella promesa cambió sus planes."
+    ],
+    "categoria": "compromiso"
+  },
+  {
+    "palabra": "amanecer",
+    "definicion": "Momento en que empieza a salir el sol.",
+    "ejemplos": [
+      "Llegamos antes del amanecer.",
+      "El amanecer pintó las nubes de naranja."
+    ],
+    "categoria": "tiempo"
+  },
+  {
+    "palabra": "bruma",
+    "definicion": "Niebla ligera.",
+    "ejemplos": [
+      "La bruma cubría el valle.",
+      "Entre la bruma se oían campanas."
+    ],
+    "categoria": "naturaleza"
+  }
+]
