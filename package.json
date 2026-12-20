@@ -1,0 +1,26 @@
+{
+  "name": "palabra-del-dia",
+  "version": "1.0.0",
+  "description": "Web mínima que muestra cada día una palabra del castellano con su definición y dos ejemplos. Proyecto de aprendizaje por fases: app estática, tests E2E con Playwright, pruebas de API con Bruno y CI.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mikethrandir/palabra-del-dia.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mikethrandir/palabra-del-dia/issues"
+  },
+  "homepage": "https://github.com/mikethrandir/palabra-del-dia#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}
