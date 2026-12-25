@@ -71,6 +71,14 @@ h2 {
   line-height: 1.6;
 }
 
+.etimologia {
+  margin: 0.8rem 0 0;
+  font-size: 0.9rem;
+  font-style: italic;
+  color: #6b625a;
+  line-height: 1.5;
+}
+
 li {
   margin: 0.4rem 0;
   line-height: 1.5;
@@ -99,6 +107,7 @@ li {
 
   .fecha,
   .estado,
+  .etimologia,
   h2,
   .etiqueta {
     color: #c8b9a6;
