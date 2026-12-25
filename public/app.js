@@ -10,12 +10,6 @@ const elementos = {
 
 const RAE_API_BASE = 'https://rae-api.com/api';
 
-function diaDelAnio(fecha) {
-  const inicio = Date.UTC(fecha.getFullYear(), 0, 1);
-  const actual = Date.UTC(fecha.getFullYear(), fecha.getMonth(), fecha.getDate());
-  return Math.floor((actual - inicio) / 86400000) + 1;
-}
-
 function mostrarFecha(fecha) {
   elementos.fecha.textContent = fecha.toLocaleDateString('es-ES', {
     weekday: 'long',
@@ -25,8 +19,8 @@ function mostrarFecha(fecha) {
   });
 }
 
-function mostrarPalabraLocal(palabras, fecha) {
-  const indice = diaDelAnio(fecha) % palabras.length;
+function mostrarPalabraLocal(palabras) {
+  const indice = Math.floor(Math.random() * palabras.length);
   const actual = palabras[indice];
 
   elementos.palabra.textContent = actual.palabra;
@@ -70,19 +64,19 @@ function traducirCategoria(categoria) {
   return mapa[categoria] || categoria || '';
 }
 
-async function obtenerPalabraDelDiaRAE() {
-  // Paso 1: obtener la palabra del día
-  const respDiaria = await fetch(`${RAE_API_BASE}/daily`);
-  if (!respDiaria.ok) {
-    throw new Error(`Error al obtener palabra del día: HTTP ${respDiaria.status}`);
+async function obtenerPalabraAleatoriaRAE() {
+  // Paso 1: obtener una palabra aleatoria del diccionario
+  const respAleatoria = await fetch(`${RAE_API_BASE}/random`);
+  if (!respAleatoria.ok) {
+    throw new Error(`Error al obtener palabra aleatoria: HTTP ${respAleatoria.status}`);
   }
 
-  const datosDiarios = await respDiaria.json();
-  if (!datosDiarios.ok || !datosDiarios.data?.word) {
-    throw new Error('La API no devolvió una palabra del día válida');
+  const datosAleatorios = await respAleatoria.json();
+  if (!datosAleatorios.ok || !datosAleatorios.data?.word) {
+    throw new Error('La API no devolvió una palabra aleatoria válida');
   }
 
-  const palabra = datosDiarios.data.word;
+  const palabra = datosAleatorios.data.word;
 
   // Paso 2: obtener la definición completa
   const respPalabra = await fetch(`${RAE_API_BASE}/words/${encodeURIComponent(palabra)}`);
@@ -98,7 +92,7 @@ async function obtenerPalabraDelDiaRAE() {
   return mapearRespuestaRAE(datosPalabra.data);
 }
 
-function mostrarPalabraRAE(datos, fecha) {
+function mostrarPalabraRAE(datos) {
   elementos.palabra.textContent = datos.palabra;
   elementos.categoria.textContent = datos.categoria;
   elementos.definicion.textContent = datos.definicion;
@@ -132,16 +126,16 @@ async function iniciar() {
   mostrarFecha(fecha);
 
   try {
-    elementos.estado.textContent = 'Cargando palabra del día desde la RAE...';
-    const datos = await obtenerPalabraDelDiaRAE();
-    mostrarPalabraRAE(datos, fecha);
+    elementos.estado.textContent = 'Cargando palabra aleatoria desde la RAE...';
+    const datos = await obtenerPalabraAleatoriaRAE();
+    mostrarPalabraRAE(datos);
   } catch (errorRAE) {
     console.warn('No se pudo conectar con la API de la RAE, usando datos locales:', errorRAE);
 
     try {
       elementos.estado.textContent = 'Usando datos locales (API de la RAE no disponible)...';
       const palabras = await cargarPalabrasLocales();
-      mostrarPalabraLocal(palabras, fecha);
+      mostrarPalabraLocal(palabras);
     } catch (errorLocal) {
       elementos.estado.textContent = 'No se pudo cargar la palabra. Sirve la raíz del repo con Live Server y abre public/index.html.';
       console.error(errorLocal);
