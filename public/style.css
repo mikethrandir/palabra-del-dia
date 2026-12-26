@@ -10,6 +10,10 @@
   --sello-fondo: #f0e4d3;
   --sello-texto: #7a4e32;
   --sombra: rgb(47 42 36 / 10%);
+  --hoja: #fffef9;
+  --linea-cuaderno: #c7d5df;
+  --margen-cuaderno: #d8a09a;
+  --sombra-hoja: rgb(47 42 36 / 12%);
 }
 
 * {
@@ -36,8 +40,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
-  padding: 0.8rem 0;
+  gap: 1.5rem;
+  padding: 1rem 0 1.25rem;
   border-top: 3px double var(--linea);
   border-bottom: 1px solid var(--linea);
 }
@@ -47,8 +51,8 @@ body {
 }
 
 .gato-lector {
-  width: 72px;
-  height: 72px;
+  width: 152px;
+  height: 152px;
   flex: 0 0 auto;
 }
 
@@ -85,6 +89,23 @@ body {
   box-shadow: 0 14px 35px var(--sombra);
 }
 
+.hoja-cuaderno {
+  margin: 0 0 1.25rem;
+  padding: 1.2rem 1.25rem 1.2rem 3.25rem;
+  border: 1px solid var(--linea);
+  border-radius: 2px;
+  background-color: var(--hoja);
+  background-image:
+    linear-gradient(to right, transparent 2rem, var(--margen-cuaderno) 2rem, var(--margen-cuaderno) calc(2rem + 1px), transparent calc(2rem + 1px)),
+    repeating-linear-gradient(to bottom, transparent 0, transparent 1.75rem, var(--linea-cuaderno) 1.75rem, var(--linea-cuaderno) calc(1.75rem + 1px));
+  box-shadow: 3px 3px 0 var(--sombra-hoja);
+}
+
+.hoja-cuaderno h1 {
+  position: relative;
+  font-style: italic;
+}
+
 h1 {
   margin: 0;
   font-size: clamp(2.8rem, 9vw, 5rem);
@@ -97,7 +118,7 @@ h1 {
 .categoria {
   display: inline-block;
   max-width: 100%;
-  margin: 0.75rem 0 0;
+  margin: 0;
   padding: 0.25rem 0.55rem;
   border: 1px solid var(--linea);
   border-radius: 3px;
@@ -183,12 +204,20 @@ h2::after {
   }
 
   .cabecera {
-    padding: 0.65rem 0;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1rem 0;
+    text-align: center;
   }
 
   .gato-lector {
-    width: 58px;
-    height: 58px;
+    order: -1;
+    width: 128px;
+    height: 128px;
+  }
+
+  .hoja-cuaderno {
+    padding: 1rem 1rem 1rem 2.75rem;
   }
 
   .fecha {
@@ -220,6 +249,10 @@ h2::after {
     --sello-fondo: #3a2d22;
     --sello-texto: #e7c9a8;
     --sombra: rgb(0 0 0 / 25%);
+    --hoja: #282b2c;
+    --linea-cuaderno: #3d4a52;
+    --margen-cuaderno: #7a4b48;
+    --sombra-hoja: rgb(0 0 0 / 30%);
   }
 
   body {
