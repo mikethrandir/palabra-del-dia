@@ -1,7 +1,7 @@
 {
   "id": "./index.html",
   "name": "Palabra del día",
-  "short_name": "Palabra",
+  "short_name": "Palabras",
   "description": "Una palabra del castellano cada día, con definición y ejemplos.",
   "lang": "es",
   "start_url": "./index.html",

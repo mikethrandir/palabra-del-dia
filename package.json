@@ -7,7 +7,9 @@
     "doc": "docs"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test tests/rotate-words.test.mjs",
+    "rotate:words": "node scripts/rotate-words.mjs",
+    "validate:words": "node scripts/rotate-words.mjs --validar"
   },
   "repository": {
     "type": "git",
