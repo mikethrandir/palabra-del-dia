@@ -179,10 +179,16 @@ async function iniciar() {
       const palabras = await cargarPalabrasLocales();
       mostrarPalabraLocal(palabras);
     } catch (errorLocal) {
-      elementos.estado.textContent = 'No se pudo cargar la palabra. Sirve la raíz del repo con Live Server y abre public/index.html.';
+      elementos.estado.textContent = 'No se pudo cargar la palabra. Comprueba tu conexión y vuelve a intentarlo.';
       console.error(errorLocal);
     }
   }
+}
+
+if ('serviceWorker' in navigator && window.isSecureContext) {
+  navigator.serviceWorker.register('./sw.js').catch((error) => {
+    console.warn('No se pudo registrar el service worker:', error);
+  });
 }
 
 iniciar();
