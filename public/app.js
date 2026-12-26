@@ -9,6 +9,7 @@ const elementos = {
 };
 
 const RAE_API_BASE = 'https://rae-api.com/api';
+const CACHE_KEY = 'palabra-del-dia-rae';
 
 function mostrarFecha(fecha) {
   elementos.fecha.textContent = fecha.toLocaleDateString('es-ES', {
@@ -17,6 +18,40 @@ function mostrarFecha(fecha) {
     month: 'long',
     year: 'numeric'
   });
+}
+
+function claveFecha(fecha) {
+  const mes = String(fecha.getMonth() + 1).padStart(2, '0');
+  const dia = String(fecha.getDate()).padStart(2, '0');
+  return `${fecha.getFullYear()}-${mes}-${dia}`;
+}
+
+function leerCacheRAE(fecha) {
+  try {
+    const cache = JSON.parse(localStorage.getItem(CACHE_KEY));
+    if (
+      cache?.fecha !== claveFecha(fecha) ||
+      typeof cache?.datos?.palabra !== 'string' ||
+      typeof cache?.datos?.definicion !== 'string' ||
+      !Array.isArray(cache?.datos?.ejemplos)
+    ) {
+      return null;
+    }
+    return cache.datos;
+  } catch {
+    return null;
+  }
+}
+
+function guardarCacheRAE(fecha, datos) {
+  try {
+    localStorage.setItem(CACHE_KEY, JSON.stringify({
+      fecha: claveFecha(fecha),
+      datos
+    }));
+  } catch (error) {
+    console.warn('No se pudo guardar la caché de la RAE:', error);
+  }
 }
 
 function mostrarPalabraLocal(palabras) {
@@ -125,9 +160,16 @@ async function iniciar() {
   const fecha = new Date();
   mostrarFecha(fecha);
 
+  const datosCache = leerCacheRAE(fecha);
+  if (datosCache) {
+    mostrarPalabraRAE(datosCache);
+    return;
+  }
+
   try {
-    elementos.estado.textContent = 'Cargando palabra aleatoria desde la RAE...';
+    elementos.estado.textContent = 'Cargando palabra desde la RAE...';
     const datos = await obtenerPalabraAleatoriaRAE();
+    guardarCacheRAE(fecha, datos);
     mostrarPalabraRAE(datos);
   } catch (errorRAE) {
     console.warn('No se pudo conectar con la API de la RAE, usando datos locales:', errorRAE);
