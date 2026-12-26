@@ -10,19 +10,14 @@
 <body>
   <main class="contenedor">
     <header class="cabecera">
-      <div>
-        <p class="etiqueta">Palabra del día</p>
-        <p id="fecha" class="fecha"></p>
-      </div>
-      <img class="gato-lector" src="gato-lector.svg" alt="" width="152" height="152">
+      <p class="etiqueta">Palabra del día</p>
+      <p id="fecha" class="fecha"></p>
     </header>
 
     <p id="estado" class="estado" role="status"></p>
 
-    <article class="tarjeta" aria-live="polite">
-      <div class="hoja-cuaderno">
-        <h1 id="palabra"></h1>
-      </div>
+    <article class="hoja-cuaderno" aria-live="polite">
+      <h1 id="palabra"></h1>
       <p id="categoria" class="categoria"></p>
       <p id="definicion" class="definicion"></p>
       <p id="etimologia" class="etimologia"></p>
