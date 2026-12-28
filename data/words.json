@@ -1,272 +1,272 @@
 [
   {
-    "palabra": "conocimiento",
-    "definicion": "Conjunto de ideas e información que se posee sobre una materia.",
+    "palabra": "admiración",
+    "definicion": "Sentimiento de respeto y agrado ante algo digno de elogio.",
     "ejemplos": [
-      "Su conocimiento de la historia permite entender el presente.",
-      "El conocimiento se amplía cuando contrastamos fuentes."
+      "Siento admiración por su constancia.",
+      "La admiración que despierta su trabajo es merecida."
+    ],
+    "categoria": "emociones"
+  },
+  {
+    "palabra": "compasión",
+    "definicion": "Sentimiento de comprensión del dolor ajeno que impulsa a ayudar.",
+    "ejemplos": [
+      "Miró al desconocido con compasión.",
+      "La compasión no sustituye a la justicia, pero la humaniza."
+    ],
+    "categoria": "emociones"
+  },
+  {
+    "palabra": "respeto",
+    "definicion": "Consideración y trato considerado hacia las personas o las normas.",
+    "ejemplos": [
+      "Se gana el respeto con coherencia.",
+      "Guardó un respeto absoluto por las ideas ajenas."
+    ],
+    "categoria": "relaciones"
+  },
+  {
+    "palabra": "promesa",
+    "definicion": "Palabra u oferta de hacer algo.",
+    "ejemplos": [
+      "Me hizo una promesa y la cumplió.",
+      "Aquella promesa cambió sus planes."
+    ],
+    "categoria": "compromiso"
+  },
+  {
+    "palabra": "efímero",
+    "definicion": "Que dura muy poco tiempo.",
+    "ejemplos": [
+      "La belleza del instante es efímera.",
+      "Guardó aquel recuerdo efímero en una foto."
+    ],
+    "categoria": "tiempo"
+  },
+  {
+    "palabra": "experiencia",
+    "definicion": "Conocimiento o habilidad adquirida por la práctica; también, acontecimiento vivido.",
+    "ejemplos": [
+      "La experiencia le permitió resolver el problema con calma.",
+      "Fue una experiencia que recordará toda la vida."
+    ],
+    "categoria": "vida"
+  },
+  {
+    "palabra": "curiosidad",
+    "definicion": "Deseo de conocer o averiguar algo.",
+    "ejemplos": [
+      "La curiosidad la llevó a explorar la vieja biblioteca.",
+      "Su curiosidad científica hace preguntas incluso sobre lo cotidiano."
     ],
     "categoria": "mente"
   },
   {
-    "palabra": "tradición",
-    "definicion": "Costumbre o conocimiento que se transmite de generación en generación.",
+    "palabra": "asombro",
+    "definicion": "Admiración o sorpresa grande.",
     "ejemplos": [
-      "La tradición oral conserva historias familiares.",
-      "Esa receta sigue una tradición de tres generaciones."
+      "Miró el cielo con asombro.",
+      "La noticia causó asombro en la sala."
+    ],
+    "categoria": "sentimientos"
+  },
+  {
+    "palabra": "belleza",
+    "definicion": "Cualidad de lo que resulta agradable a los sentidos o al espíritu.",
+    "ejemplos": [
+      "La belleza del texto está en su sencillez.",
+      "Contempló la belleza del amanecer."
+    ],
+    "categoria": "cualidad"
+  },
+  {
+    "palabra": "calma",
+    "definicion": "Estado de tranquilidad y ausencia de agitación.",
+    "ejemplos": [
+      "Habló con calma antes de responder.",
+      "La calma del paisaje invitaba a quedarse."
+    ],
+    "categoria": "emociones"
+  },
+  {
+    "palabra": "fulgor",
+    "definicion": "Brillo intenso.",
+    "ejemplos": [
+      "El fulgor de la luna guiaba el camino.",
+      "Se apagó el fulgor de la hoguera."
+    ],
+    "categoria": "luz"
+  },
+  {
+    "palabra": "arte",
+    "definicion": "Actividad creativa que expresa ideas o emociones mediante formas, sonidos o palabras.",
+    "ejemplos": [
+      "El arte permite mirar lo cotidiano de otra manera.",
+      "La exposición reúne arte clásico y contemporáneo."
     ],
     "categoria": "cultura"
   },
   {
-    "palabra": "altruismo",
-    "definicion": "Disposición a ayudar a otros sin buscar beneficio propio.",
+    "palabra": "atardecer",
+    "definicion": "Momento en que el sol se pone.",
     "ejemplos": [
-      "Su altruismo se refleja en el voluntariado.",
-      "El altruismo puede expresarse con gestos pequeños."
+      "El atardecer tiñó las nubes de naranja.",
+      "Pasearon en silencio durante el atardecer."
     ],
-    "categoria": "carácter"
+    "categoria": "naturaleza"
   },
   {
-    "palabra": "diálogo",
-    "definicion": "Conversación entre dos o más personas que intercambian ideas.",
+    "palabra": "lucidez",
+    "definicion": "Claridad para entender o razonar.",
     "ejemplos": [
-      "El diálogo permitió resolver el malentendido.",
-      "Un buen diálogo exige escuchar tanto como hablar."
+      "Recuperó la lucidez después de la siesta.",
+      "Explicó el problema con lucidez."
     ],
-    "categoria": "comunicación"
+    "categoria": "mente"
   },
   {
-    "palabra": "amistad",
-    "definicion": "Relación de afecto y confianza entre personas.",
+    "palabra": "identidad",
+    "definicion": "Conjunto de rasgos que definen a una persona o comunidad.",
     "ejemplos": [
-      "Su amistad nació en la universidad.",
-      "Una amistad verdadera se cuida con tiempo y escucha."
+      "La identidad del barrio se refleja en sus fiestas.",
+      "Perder el miedo le ayudó a afirmar su identidad."
+    ],
+    "categoria": "vida"
+  },
+  {
+    "palabra": "confianza",
+    "definicion": "Seguridad en la honestidad o capacidad de alguien o algo.",
+    "ejemplos": [
+      "Depositó su confianza en un amigo leal.",
+      "La confianza se construye con hechos, no solo con palabras."
     ],
     "categoria": "relaciones"
   },
   {
-    "palabra": "afecto",
-    "definicion": "Sentimiento de cariño hacia una persona o cosa.",
+    "palabra": "utilidad",
+    "definicion": "Cualidad de ser útil o provechoso.",
     "ejemplos": [
-      "Le tiene un gran afecto a su ciudad.",
-      "Demostró su afecto con un gesto sencillo."
+      "La utilidad de esta herramienta es evidente.",
+      "Discutió la utilidad de la reunión con argumentos claros."
     ],
-    "categoria": "emociones"
+    "categoria": "cualidad"
   },
   {
-    "palabra": "análisis",
-    "definicion": "Examen detallado de algo para entender sus partes o su funcionamiento.",
+    "palabra": "sosiego",
+    "definicion": "Tranquilidad y calma.",
     "ejemplos": [
-      "El análisis de los datos reveló un error en la medición.",
-      "Conviene hacer un análisis pausado antes de tomar una decisión."
+      "Después de la tormenta llegó el sosiego.",
+      "Hablaba con un sosiego que tranquilizaba."
     ],
-    "categoria": "mente"
+    "categoria": "sentimientos"
   },
   {
-    "palabra": "constancia",
-    "definicion": "Persistencia firme en una acción o propósito.",
+    "palabra": "amanecer",
+    "definicion": "Momento en que empieza a salir el sol.",
     "ejemplos": [
-      "La constancia es más útil que la prisa.",
-      "Su constancia en el estudio dio resultados."
+      "Llegamos antes del amanecer.",
+      "El amanecer pintó las nubes de naranja."
+    ],
+    "categoria": "tiempo"
+  },
+  {
+    "palabra": "prudencia",
+    "definicion": "Cuidado y sensatez al actuar o decidir.",
+    "ejemplos": [
+      "Por prudencia, revisó el documento antes de firmarlo.",
+      "La prudencia aconseja no prometer lo que no podemos cumplir."
     ],
     "categoria": "carácter"
   },
   {
-    "palabra": "comprender",
-    "definicion": "Entender el significado o la razón de algo o de alguien.",
+    "palabra": "viaje",
+    "definicion": "Desplazamiento de un lugar a otro, especialmente lejano.",
     "ejemplos": [
-      "Comprendo tu preocupación, pero necesito más datos.",
-      "Leí el texto dos veces para comprenderlo bien."
+      "El viaje le permitió conocer otra cultura.",
+      "Cada viaje cambia un poco nuestra mirada."
     ],
-    "categoria": "acciones"
+    "categoria": "vida"
   },
   {
-    "palabra": "comprensión",
-    "definicion": "Capacidad de entender el significado o los motivos de algo.",
+    "palabra": "bruma",
+    "definicion": "Niebla ligera.",
     "ejemplos": [
-      "Su explicación facilitó la comprensión del problema.",
-      "La lectura requiere comprensión, no solo descifrado."
+      "La bruma cubría el valle.",
+      "Entre la bruma se oían campanas."
     ],
-    "categoria": "mente"
+    "categoria": "naturaleza"
   },
   {
-    "palabra": "humildad",
-    "definicion": "Cualidad de no considerarse superior a los demás.",
+    "palabra": "elocuencia",
+    "definicion": "Capacidad de expresarse con fluidez, claridad y persuasión.",
     "ejemplos": [
-      "Aceptó la corrección con humildad.",
-      "Su humildad le permite aprender de cualquier persona."
-    ],
-    "categoria": "carácter"
-  },
-  {
-    "palabra": "claridad",
-    "definicion": "Cualidad de lo que se entiende o se ve con facilidad.",
-    "ejemplos": [
-      "Expuso sus ideas con claridad.",
-      "La claridad de la explicación evitó confusiones."
-    ],
-    "categoria": "cualidad"
-  },
-  {
-    "palabra": "contemplar",
-    "definicion": "Mirar algo con atención y detención.",
-    "ejemplos": [
-      "Contempló el paisaje desde el mirador.",
-      "Conviene contemplar el problema desde otra perspectiva."
-    ],
-    "categoria": "acciones"
-  },
-  {
-    "palabra": "alivio",
-    "definicion": "Sensación de bienestar al cesar una pena o presión.",
-    "ejemplos": [
-      "Sentí alivio al conocer la buena noticia.",
-      "Un paseo breve le produjo alivio."
-    ],
-    "categoria": "emociones"
-  },
-  {
-    "palabra": "profundidad",
-    "definicion": "Distancia desde la superficie hasta el fondo; también, intensidad o conocimiento profundo.",
-    "ejemplos": [
-      "La profundidad del lago impresiona.",
-      "El ensayo aborda el tema con profundidad y originalidad."
-    ],
-    "categoria": "cualidad"
-  },
-  {
-    "palabra": "esperanza",
-    "definicion": "Confianza en que algo deseado puede suceder.",
-    "ejemplos": [
-      "Mantuvo la esperanza durante la espera.",
-      "La esperanza de un futuro mejor les dio fuerzas."
-    ],
-    "categoria": "emociones"
-  },
-  {
-    "palabra": "valor",
-    "definicion": "Importancia o utilidad de algo; también, calidad moral o fuerza.",
-    "ejemplos": [
-      "El valor de la amistad no se mide en dinero.",
-      "Demostró valor al defender una idea impopular."
-    ],
-    "categoria": "cualidad"
-  },
-  {
-    "palabra": "memoria",
-    "definicion": "Capacidad de recordar o conjunto de recuerdos.",
-    "ejemplos": [
-      "La memoria guarda detalles que la fotografía no recoge.",
-      "Ejercitar la memoria ayuda a mantenerla ágil."
-    ],
-    "categoria": "mente"
-  },
-  {
-    "palabra": "paciencia",
-    "definicion": "Capacidad de esperar o soportar dificultades sin alterarse.",
-    "ejemplos": [
-      "La paciencia es necesaria para aprender un oficio.",
-      "Escuchó con paciencia toda la explicación."
-    ],
-    "categoria": "carácter"
-  },
-  {
-    "palabra": "sutileza",
-    "definicion": "Cualidad de lo que es delicado, fino o difícil de percibir.",
-    "ejemplos": [
-      "Detectó la sutileza de la ironía.",
-      "La sutileza del gesto dijo más que las palabras."
-    ],
-    "categoria": "cualidad"
-  },
-  {
-    "palabra": "respuesta",
-    "definicion": "Lo que se dice o hace como reacción a una pregunta o situación.",
-    "ejemplos": [
-      "Su respuesta fue clara y respetuosa.",
-      "La mejor respuesta a la crítica fue reconocer el error."
+      "Defendió su idea con notable elocuencia.",
+      "La elocuencia no consiste en hablar mucho, sino en decir lo necesario."
     ],
     "categoria": "comunicación"
   },
   {
-    "palabra": "imaginación",
-    "definicion": "Capacidad de representar ideas o imágenes en la mente.",
+    "palabra": "horizonte",
+    "definicion": "Línea donde parece unirse el cielo y la tierra.",
     "ejemplos": [
-      "Su imaginación transformó un paseo en una aventura.",
-      "La imaginación ayuda a encontrar soluciones originales."
+      "El sol se escondía en el horizonte.",
+      "Miró el horizonte con calma."
+    ],
+    "categoria": "naturaleza"
+  },
+  {
+    "palabra": "aurora",
+    "definicion": "Luz que aparece en el cielo antes de salir el sol.",
+    "ejemplos": [
+      "La aurora tiñó el horizonte de rosa.",
+      "Salimos a ver la aurora antes de desayunar."
+    ],
+    "categoria": "naturaleza"
+  },
+  {
+    "palabra": "serenidad",
+    "definicion": "Estado de calma y paz interior.",
+    "ejemplos": [
+      "Afrontó la espera con serenidad.",
+      "La serenidad del lago invitaba a quedarse."
+    ],
+    "categoria": "sentimientos"
+  },
+  {
+    "palabra": "quimera",
+    "definicion": "Ilusión o proyecto irrealizable.",
+    "ejemplos": [
+      "Perseguir esa quimera le quitó el sueño.",
+      "Para él, viajar sin mapa era una quimera."
+    ],
+    "categoria": "imaginación"
+  },
+  {
+    "palabra": "descubrimiento",
+    "definicion": "Acción de encontrar algo desconocido u oculto.",
+    "ejemplos": [
+      "El descubrimiento de una antigua carta cambió la investigación.",
+      "Hizo un descubrimiento importante durante el análisis."
+    ],
+    "categoria": "cultura"
+  },
+  {
+    "palabra": "reflexión",
+    "definicion": "Consideración pausada y profunda sobre algo.",
+    "ejemplos": [
+      "Después de una reflexión serena, cambió de opinión.",
+      "La reflexión sobre el error evitó que se repitiera."
     ],
     "categoria": "mente"
   },
   {
-    "palabra": "precisión",
-    "definicion": "Exactitud y cuidado al definir o hacer algo.",
+    "palabra": "lectura",
+    "definicion": "Acción de leer un texto.",
     "ejemplos": [
-      "Respondió con precisión a cada pregunta.",
-      "La precisión del instrumento permite mediciones fiables."
-    ],
-    "categoria": "cualidad"
-  },
-  {
-    "palabra": "sentido",
-    "definicion": "Capacidad de percepción; también, significado o dirección de algo.",
-    "ejemplos": [
-      "El sentido del oído se agudiza en la oscuridad.",
-      "No entiendo el sentido de esa decisión."
+      "La lectura de la novela me obligó a revisar mis prejuicios.",
+      "La lectura diaria amplía el vocabulario."
     ],
     "categoria": "mente"
-  },
-  {
-    "palabra": "elegancia",
-    "definicion": "Cualidad de lo que resulta agradable y distinguido por su sencillez y proporción.",
-    "ejemplos": [
-      "Vestía con elegancia sin llamar la atención.",
-      "La elegancia de la solución está en su sencillez."
-    ],
-    "categoria": "cualidad"
-  },
-  {
-    "palabra": "empatía",
-    "definicion": "Capacidad de comprender lo que siente otra persona.",
-    "ejemplos": [
-      "Escuchó con empatía sin interrumpir.",
-      "La empatía facilita resolver los conflictos."
-    ],
-    "categoria": "relaciones"
-  },
-  {
-    "palabra": "interpretar",
-    "definicion": "Explicar o entender el sentido de algo.",
-    "ejemplos": [
-      "Cada lector puede interpretar el poema de forma distinta.",
-      "Interpretó el silencio como una señal de desacuerdo."
-    ],
-    "categoria": "acciones"
-  },
-  {
-    "palabra": "armonía",
-    "definicion": "Equilibrio y correspondencia agradable entre las partes de un conjunto.",
-    "ejemplos": [
-      "Existía armonía entre la música y el paisaje.",
-      "La armonía del equipo mejoró el resultado."
-    ],
-    "categoria": "cualidad"
-  },
-  {
-    "palabra": "palabra",
-    "definicion": "Unidad de lenguaje con significado que puede pronunciarse o escribirse.",
-    "ejemplos": [
-      "Eligió cada palabra con cuidado.",
-      "Una sola palabra puede cambiar el sentido de una frase."
-    ],
-    "categoria": "comunicación"
-  },
-  {
-    "palabra": "iniciativa",
-    "definicion": "Acción de empezar algo o capacidad para hacerlo.",
-    "ejemplos": [
-      "Tomó la iniciativa y propuso una solución.",
-      "Su iniciativa mejoró el ambiente de trabajo."
-    ],
-    "categoria": "carácter"
   }
 ]
